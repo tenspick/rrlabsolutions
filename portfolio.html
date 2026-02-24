@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Showcase | RR Lab Solutions</title>
+    <meta name="description"
+        content="View our extensive gallery showcasing cleanroom installations, lab furniture setups, and FRP system executions." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { navy: '#071326', blue: '#0A2540', accent: '#3B82F6' },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="bg-white text-slate-900 font-sans antialiased">
+    <header class="fixed w-full z-50 transition-all duration-300 glass-nav border-b border-slate-100 py-4 shadow-sm">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="assets/images/logo-bg.png" alt="RR Mark"
+                    class="h-10 w-auto group-hover:rotate-6 transition-transform" />
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-xl tracking-tight text-brand-navy">RR LAB SOLUTIONS</span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Engineering
+                        Excellence</span>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
+                <a href="index.html" class="hover:text-brand-accent transition-colors">Home</a>
+                <a href="about.html" class="hover:text-brand-accent transition-colors">About Us</a>
+                <a href="services.html" class="hover:text-brand-accent transition-colors">Expertise</a>
+                <a href="portfolio.html"
+                    class="hover:text-brand-accent transition-colors font-bold text-brand-navy">Showcase</a>
+                <a href="clients.html" class="hover:text-brand-accent transition-colors">Clients</a>
+                <a href="contact.html"
+                    class="bg-brand-navy text-white px-6 py-2.5 rounded-full hover:bg-brand-accent transition-all shadow-lg hover:shadow-brand-accent/20">Contact
+                    Us</a>
+            </nav>
+            <button id="menuToggle" class="md:hidden p-2 text-brand-navy">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7">
+                    </path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobileMenu"
+            class="hidden md:hidden absolute top-full left-0 w-full bg-white border-b border-slate-100 p-6 flex flex-col gap-4 shadow-xl">
+            <a href="index.html" class="text-lg font-medium py-2">Home</a>
+            <a href="about.html" class="text-lg font-medium py-2">About Us</a>
+            <a href="services.html" class="text-lg font-medium py-2">Expertise</a>
+            <a href="portfolio.html" class="text-lg font-medium py-2 text-brand-accent">Showcase</a>
+            <a href="clients.html" class="text-lg font-medium py-2">Clients</a>
+            <a href="contact.html" class="bg-brand-navy text-white text-center px-6 py-3 rounded-lg">Contact Us</a>
+        </div>
+    </header>
+    <main class="pt-32 pb-24">
+        <div class="container mx-auto px-6">
+
+            <!-- Hero Header -->
+            <div class="text-center max-w-4xl mx-auto mb-16 reveal">
+                <h1 class="text-5xl md:text-6xl font-serif font-bold text-brand-navy mb-6">Our Showcase</h1>
+                <div class="h-1.5 w-24 bg-brand-accent mx-auto rounded-full mb-6"></div>
+                <p class="text-xl text-slate-600 leading-relaxed">
+                    Over 250+ successful installations. Browse selected photos outlining our precision execution across
+                    cleanrooms, lab setups, and technical distribution systems.
+                </p>
+            </div>
+
+            <!-- Large Gallery -->
+            <div class="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-6 space-y-6">
+                <!-- Clean Rooms -->
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Clean-Room-Projects/Clean-room-5.png"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Clean-Room-Projects/Clean-room-6.jpg"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Clean-Room-Projects/Clean-room-11.png"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+
+                <!-- Lab Furniture -->
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Lab-Furniture/Lab-Furniture-1.png"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Lab-Furniture/Lab-Furniture-3.png"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Lab-Furniture/Lab-Furniture-8.jpg"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+
+                <!-- Gas / Utilities -->
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Gas-Distribution/Gas-Dis-5.jpg"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Gas-Distribution/Gas-Dis-7.jpg"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+
+                <!-- FRP Systems -->
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/FRPS-System/FRPS-8.jpg"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/FRPS-System/FRPS-9.jpg"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/FRPS-System/FRPS-6.jpg"
+                        class="w-full rounded-2xl shadow-md border border-slate-100 group-hover:scale-110 transition-transform duration-700" />
+                </div>
+
+                <!-- More Cleanrooms -->
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Clean-Room-Projects/Clean-room-16.jpg"
+                        class="w-full rounded-2xl shadow-md border border-slate-100" />
+                </div>
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Clean-Room-Projects/Clean-room-12.jpg"
+                        class="w-full rounded-2xl shadow-md border border-slate-100" />
+                </div>
+                <div
+                    class="break-inside-avoid reveal overflow-hidden rounded-2xl group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-500">
+                    <img src="assets/images/Gas-Distribution/Gas-Dis-1.jpg"
+                        class="w-full rounded-2xl shadow-md border border-slate-100" />
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-brand-navy pt-20 pb-10 border-t border-brand-blue/30 text-white mt-10">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="md:col-span-2">
+                <a href="index.html" class="flex items-center gap-3 mb-6 group inline-flex">
+                    <img src="assets/images/logo-bg.png" alt="RR Mark"
+                        class="h-10 w-auto group-hover:rotate-6 transition-transform brightness-0 invert" />
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-xl tracking-tight text-white">RR LAB SOLUTIONS</span>
+                        <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Engineering
+                            Excellence</span>
+                    </div>
+                </a>
+                <p class="text-slate-400 max-w-sm leading-relaxed mb-6">#218, 2nd Floor, 2nd Cross, Sachidananda Nagara,
+                    RR Nagar, Benguluru - 560098</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-6 uppercase tracking-wider text-sm">Company</h4>
+                <ul class="space-y-4 text-slate-400">
+                    <li><a href="index.html" class="hover:text-brand-accent transition-colors">Home</a></li>
+                    <li><a href="about.html" class="hover:text-brand-accent transition-colors">About Us</a></li>
+                    <li><a href="services.html" class="hover:text-brand-accent transition-colors">Expertise</a></li>
+                    <li><a href="portfolio.html" class="hover:text-brand-accent transition-colors">Showcase</a></li>
+                    <li><a href="clients.html" class="hover:text-brand-accent transition-colors">Clients</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-6 uppercase tracking-wider text-sm">Contact</h4>
+                <p class="text-slate-400 leading-relaxed mb-4">+91 9845755344<br />rrlabsolutions@gmail.com</p>
+                <a href="contact.html" class="text-brand-accent hover:text-white font-bold transition-colors">Get In
+                    Touch &rarr;</a>
+            </div>
+        </div>
+        <div
+            class="container mx-auto px-6 pt-8 border-t border-brand-blue flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-sm">
+            <p>&copy; 2026 RR Lab Solutions. All rights reserved. <span
+                    class="ml-2 font-medium text-slate-300 whitespace-nowrap">Crafted
+                    with <span class="text-brand-accent">&hearts;</span> by <a href="https://www.tenspick.com"
+                        target="_blank"
+                        class="text-brand-accent font-bold hover:text-white transition-colors underline decoration-brand-accent/50 underline-offset-4">tenspick</a></span>
+            </p>
+            <div class="flex gap-6">
+                <a href="privacy-policy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="terms-conditions.html" class="hover:text-white transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+    </script>
+</body>
+
+</html>

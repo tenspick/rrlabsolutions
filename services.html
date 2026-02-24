@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Expertise & Services | RR Lab Solutions</title>
+    <meta name="description"
+        content="Explore RR Lab Solutions core services: Lab Furniture Manufacturing, Gas Distribution Systems, Cleanroom Solutions, and FRP Engineering Systems." />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { navy: '#071326', blue: '#0A2540', accent: '#3B82F6' },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="bg-white text-slate-900 font-sans antialiased">
+    <header class="fixed w-full z-50 transition-all duration-300 glass-nav border-b border-slate-100 py-4 shadow-sm">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="assets/images/logo-bg.png" alt="RR Mark"
+                    class="h-10 w-auto group-hover:rotate-6 transition-transform" />
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-xl tracking-tight text-brand-navy">RR LAB SOLUTIONS</span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Engineering
+                        Excellence</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
+                <a href="index.html" class="hover:text-brand-accent transition-colors">Home</a>
+                <a href="about.html" class="hover:text-brand-accent transition-colors">About Us</a>
+                <a href="services.html"
+                    class="hover:text-brand-accent transition-colors font-bold text-brand-navy">Expertise</a>
+                <a href="portfolio.html" class="hover:text-brand-accent transition-colors">Showcase</a>
+                <a href="clients.html" class="hover:text-brand-accent transition-colors">Clients</a>
+                <a href="contact.html"
+                    class="bg-brand-navy text-white px-6 py-2.5 rounded-full hover:bg-brand-accent transition-all shadow-lg hover:shadow-brand-accent/20">Contact
+                    Us</a>
+            </nav>
+
+            <button id="menuToggle" class="md:hidden p-2 text-brand-navy">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7">
+                    </path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobileMenu"
+            class="hidden md:hidden absolute top-full left-0 w-full bg-white border-b border-slate-100 p-6 flex flex-col gap-4 shadow-xl">
+            <a href="index.html" class="text-lg font-medium py-2">Home</a>
+            <a href="about.html" class="text-lg font-medium py-2">About Us</a>
+            <a href="services.html" class="text-lg font-medium py-2 text-brand-accent">Expertise</a>
+            <a href="portfolio.html" class="text-lg font-medium py-2">Showcase</a>
+            <a href="clients.html" class="text-lg font-medium py-2">Clients</a>
+            <a href="contact.html" class="bg-brand-navy text-white text-center px-6 py-3 rounded-lg">Contact Us</a>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-0">
+        <div class="container mx-auto px-6 mb-20">
+            <!-- Hero Header -->
+            <div class="text-center max-w-4xl mx-auto reveal">
+                <h1 class="text-5xl md:text-6xl font-serif font-bold text-brand-navy mb-6">Our Core Expertise</h1>
+                <div class="h-1.5 w-24 bg-brand-accent mx-auto rounded-full mb-6"></div>
+                <p class="text-xl text-slate-600 leading-relaxed">
+                    Comprehensive, end-to-end infrastructure engineering services tailored to precise industry
+                    compliance.
+                </p>
+            </div>
+        </div>
+
+        <!-- Service 1: Lab Furniture -->
+        <section class="py-24 border-t border-slate-100 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-16 reveal">
+                    <div class="lg:w-1/2">
+                        <span class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-4 block">01 /
+                            Manufacturing</span>
+                        <h2 class="text-4xl font-serif font-bold text-brand-navy mb-6 leading-tight">Laboratory
+                            Furniture<br />Systems</h2>
+                        <p class="text-slate-600 text-lg mb-6 leading-relaxed">
+                            We design and manufacture heavy-duty lab furniture for controlled environments. Built from
+                            chemical-resistant materials, our modules are flexible, highly durable, and designed with
+                            safety as the top priority.
+                        </p>
+                        <ul class="space-y-3 mb-8 text-slate-700 font-medium">
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> Custom Lab Benches & Workstations</li>
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> Chemical Storage Units</li>
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> Modular Configurations</li>
+                        </ul>
+                    </div>
+                    <div class="lg:w-1/2 grid grid-cols-2 gap-4">
+                        <img src="assets/images/Lab-Furniture/Lab-Furniture-10.jpg"
+                            class="rounded-2xl w-full h-80 object-cover shadow-lg" alt="Lab Furniture" />
+                        <img src="assets/images/Lab-Furniture/Lab-Furniture-9.jpg"
+                            class="rounded-2xl w-full h-80 object-cover shadow-lg mt-8" alt="Lab Furniture" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 2: Gas Distribution -->
+        <section class="py-24 bg-slate-50 border-t border-slate-200">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-16 reveal">
+                    <div class="lg:w-1/2">
+                        <span class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-4 block">02 /
+                            Utility Engineering</span>
+                        <h2 class="text-4xl font-serif font-bold text-brand-navy mb-6 leading-tight">Gas
+                            Distribution<br />Systems</h2>
+                        <p class="text-slate-600 text-lg mb-6 leading-relaxed">
+                            We deliver highly specialized gas distribution networks tailored to pharma and biotech
+                            operations. Our systems manage Nitrogen, Oxygen, CO2, and Argon under strict safety
+                            guidelines.
+                        </p>
+                        <ul class="space-y-3 mt-4 text-slate-700 font-medium">
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> Controlled Pressure Regulation</li>
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> High-Purity Supply Lines</li>
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> Zero-Leak Installation & Validation</li>
+                        </ul>
+                    </div>
+                    <div class="lg:w-1/2 grid grid-cols-2 gap-4">
+                        <img src="assets/images/Gas-Distribution/Gas-Dis-3.jpg"
+                            class="rounded-2xl w-full h-80 object-cover shadow-lg" alt="Gas Pipeline" />
+                        <img src="assets/images/Gas-Distribution/Gas-Dis-8.jpg"
+                            class="rounded-2xl w-full h-80 object-cover shadow-lg mt-8" alt="Gas Pipeline" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 3: Cleanroom Solutions -->
+        <section class="py-24 border-t border-slate-100 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-16 reveal">
+                    <div class="lg:w-1/2">
+                        <span class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-4 block">03 /
+                            Infrastructure</span>
+                        <h2 class="text-4xl font-serif font-bold text-brand-navy mb-6 leading-tight">
+                            Cleanroom<br />Solutions</h2>
+                        <p class="text-slate-600 text-lg mb-6 leading-relaxed">
+                            From design to execution, we build modular cleanroom facilities equipped with advanced
+                            contamination-control systems suited for sensitive pharmaceutical and biotech manufacturing.
+                        </p>
+                        <ul class="space-y-3 mb-8 text-slate-700 font-medium">
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> Complete Modular Wall & Ceiling Panels</li>
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> Custom HVAC Integrations</li>
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> Global Compliance Standards Met</li>
+                        </ul>
+                    </div>
+                    <div class="lg:w-1/2 grid grid-cols-2 gap-4">
+                        <img src="assets/images/Clean-Room-Projects/Clean-room-14.jpg"
+                            class="rounded-2xl w-full h-80 object-cover shadow-lg" alt="Cleanroom Area" />
+                        <img src="assets/images/Clean-Room-Projects/Clean-room-17.jpg"
+                            class="rounded-2xl w-full h-80 object-cover shadow-lg mt-8" alt="Cleanroom Area" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 4: FRP Systems -->
+        <section class="py-24 bg-slate-50 border-t border-slate-200">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row-reverse items-center gap-16 reveal">
+                    <div class="lg:w-1/2">
+                        <span class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-4 block">04 /
+                            Specialty Systems</span>
+                        <h2 class="text-4xl font-serif font-bold text-brand-navy mb-6 leading-tight">FRP
+                            Engineering<br />Systems</h2>
+                        <p class="text-slate-600 text-lg mb-6 leading-relaxed">
+                            We engineer corrosion-resistant FRP (Fiberglass Reinforced Plastic) ducting and scrubber
+                            systems specifically designed to handle extreme industrial processes outperforming
+                            conventional metals.
+                        </p>
+                        <ul class="space-y-3 mt-4 text-slate-700 font-medium">
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> FRP Ducting Solutions</li>
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> Heavy-Duty Chemical Scrubber Systems</li>
+                            <li class="flex items-center gap-3"><svg class="w-5 h-5 text-brand-accent" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg> Industrial FRP Blowers</li>
+                        </ul>
+                    </div>
+                    <div class="lg:w-1/2 grid grid-cols-2 gap-4">
+                        <img src="assets/images/FRPS-System/FRPS-5.jpg"
+                            class="rounded-2xl w-full h-80 object-cover shadow-lg" alt="FRP Ducts" />
+                        <img src="assets/images/FRPS-System/FRPS-7.jpg"
+                            class="rounded-2xl w-full h-80 object-cover shadow-lg mt-8" alt="FRP Scrubber" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-brand-navy pt-20 pb-10 border-t border-brand-blue/30 text-white mt-10">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="md:col-span-2">
+                <a href="index.html" class="flex items-center gap-3 mb-6 group inline-flex">
+                    <img src="assets/images/logo-bg.png" alt="RR Mark"
+                        class="h-10 w-auto group-hover:rotate-6 transition-transform brightness-0 invert" />
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-xl tracking-tight text-white">RR LAB SOLUTIONS</span>
+                        <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Engineering
+                            Excellence</span>
+                    </div>
+                </a>
+                <p class="text-slate-400 max-w-sm leading-relaxed mb-6">#218, 2nd Floor, 2nd Cross, Sachidananda Nagara,
+                    RR Nagar, Benguluru - 560098</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-6 uppercase tracking-wider text-sm">Company</h4>
+                <ul class="space-y-4 text-slate-400">
+                    <li><a href="index.html" class="hover:text-brand-accent transition-colors">Home</a></li>
+                    <li><a href="about.html" class="hover:text-brand-accent transition-colors">About Us</a></li>
+                    <li><a href="services.html" class="hover:text-brand-accent transition-colors">Expertise</a></li>
+                    <li><a href="portfolio.html" class="hover:text-brand-accent transition-colors">Showcase</a></li>
+                    <li><a href="clients.html" class="hover:text-brand-accent transition-colors">Clients</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-6 uppercase tracking-wider text-sm">Contact</h4>
+                <p class="text-slate-400 leading-relaxed mb-4">+91 9845755344<br />rrlabsolutions@gmail.com</p>
+                <a href="contact.html" class="text-brand-accent hover:text-white font-bold transition-colors">Get In
+                    Touch &rarr;</a>
+            </div>
+        </div>
+        <div
+            class="container mx-auto px-6 pt-8 border-t border-brand-blue flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-sm">
+            <p>&copy; 2026 RR Lab Solutions. All rights reserved. <span
+                    class="ml-2 font-medium text-slate-300 whitespace-nowrap">Crafted
+                    with <span class="text-brand-accent">&hearts;</span> by <a href="https://www.tenspick.com"
+                        target="_blank"
+                        class="text-brand-accent font-bold hover:text-white transition-colors underline decoration-brand-accent/50 underline-offset-4">tenspick</a></span>
+            </p>
+            <div class="flex gap-6">
+                <a href="privacy-policy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="terms-conditions.html" class="hover:text-white transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const observerOptions = { threshold: 0.15 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+    </script>
+</body>
+
+</html>

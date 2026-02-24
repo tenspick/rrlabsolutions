@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RR Lab Solutions | Premium Laboratory & Cleanroom Engineering</title>
+  <meta name="description"
+    content="RR Lab Solutions delivers premium turnkey laboratory infrastructure, cleanroom systems, gas distribution, and FRP engineering." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+    rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#071326',
+              blue: '#0A2540',
+              accent: '#3B82F6',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero-video-gradient {
+      background: linear-gradient(to bottom, rgba(7, 19, 38, 0.7), rgba(7, 19, 38, 0.9));
+    }
+
+    .bento-card:hover img {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body class="bg-white text-slate-900 font-sans antialiased">
+
+  <header class="fixed w-full z-50 transition-all duration-300 glass-nav border-b border-slate-100">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#top" class="flex items-center gap-3 group">
+        <img src="assets/images/logo-bg.png" alt="RR Mark"
+          class="h-10 w-auto group-hover:rotate-6 transition-transform" />
+        <div class="flex flex-col">
+          <span class="font-extrabold text-xl tracking-tight text-brand-navy">RR LAB SOLUTIONS</span>
+          <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Engineering
+            Excellence</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
+        <a href="index.html" class="hover:text-brand-accent transition-colors">Home</a>
+        <a href="about.html" class="hover:text-brand-accent transition-colors">About Us</a>
+        <a href="services.html" class="hover:text-brand-accent transition-colors">Expertise</a>
+        <a href="portfolio.html" class="hover:text-brand-accent transition-colors">Showcase</a>
+        <a href="clients.html" class="hover:text-brand-accent transition-colors">Clients</a>
+        <a href="contact.html"
+          class="bg-brand-navy text-white px-6 py-2.5 rounded-full hover:bg-brand-accent transition-all shadow-lg hover:shadow-brand-accent/20">Contact
+          Us</a>
+      </nav>
+
+      <button id="menuToggle" class="md:hidden p-2 text-brand-navy">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu"
+      class="hidden md:hidden fixed inset-0 z-40 bg-white pt-24 px-6 flex-col gap-6 h-screen overflow-y-auto w-full transition-transform transform">
+      <div class="flex flex-col gap-2">
+        <a href="index.html"
+          class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Home</a>
+        <a href="about.html" class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">About
+          Us</a>
+        <a href="services.html"
+          class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Expertise</a>
+        <a href="portfolio.html"
+          class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Showcase</a>
+        <a href="clients.html"
+          class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Clients</a>
+      </div>
+      <a href="contact.html"
+        class="bg-brand-navy text-white text-center text-lg font-bold px-6 py-4 rounded-xl mt-4 shadow-xl">Contact
+        Us</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="relative h-screen flex items-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <video autoplay muted loop playsinline class="w-full h-full object-cover">
+          <source src="assets/videos/hero.mp4" type="video/mp4" />
+        </video>
+        <div class="absolute inset-0 hero-video-gradient"></div>
+      </div>
+
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="max-w-4xl reveal">
+          <span
+            class="inline-block px-4 py-1.5 mb-6 text-sm font-bold tracking-widest text-brand-accent bg-brand-accent/10 rounded-full">EST.
+            2026 | ISO CERTIFIED</span>
+          <h1 class="text-5xl md:text-7xl font-serif text-white leading-tight mb-8">
+            Precision-Engineered <br />
+            <span class="italic text-brand-accent font-light text-4xl md:text-6xl text-white/90">Turnkey
+              Solutions.</span>
+          </h1>
+          <p class="text-xl text-slate-300 mb-10 max-w-2xl leading-relaxed">
+            Delivering world-class infrastructure for pharmaceutical, biotech, and research facilities across India.
+            High-performance compliance meeting global standards.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="contact.html"
+              class="px-8 py-4 bg-brand-accent text-white font-bold rounded-xl hover:bg-white hover:text-brand-navy transition-all duration-300 transform hover:-translate-y-1">
+              Start Your Project
+            </a>
+            <a href="portfolio.html"
+              class="px-8 py-4 bg-white/10 backdrop-blur-md text-white font-bold rounded-xl border border-white/20 hover:bg-white/20 transition-all">
+              Explore Showcase
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-24 bg-slate-50">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-4xl md:text-5xl font-serif font-bold text-brand-navy mb-4">Our Core Expertise</h2>
+          <div class="h-1.5 w-24 bg-brand-accent mx-auto rounded-full mb-6"></div>
+          <p class="text-slate-500 max-w-xl mx-auto text-lg">High-performance engineering for compliance-driven
+            environments, designed for durability and precision.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[300px]">
+          <a href="lab-furniture.html"
+            class="md:col-span-8 group relative overflow-hidden rounded-3xl bg-white shadow-sm border border-slate-200 reveal block cursor-pointer">
+            <img src="assets/images/Lab-Furniture/Lab-Furniture-1.png"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              alt="Lab Furniture" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-navy/90 via-black/40 to-transparent p-8 flex flex-col justify-end">
+              <h3
+                class="text-white text-2xl font-bold mb-2 flex items-center gap-2 group-hover:text-brand-accent transition-colors">
+                Lab Furniture Manufacturing <span
+                  class="hidden group-hover:inline-block transition-transform transform translate-x-2">&rarr;</span>
+              </h3>
+              <p class="text-slate-300 max-w-md">Custom benches and modular setups with durable, chemical-resistant
+                finishes.</p>
+            </div>
+          </a>
+
+          <a href="gas-distribution.html"
+            class="md:col-span-4 group relative overflow-hidden rounded-3xl bg-white shadow-sm border border-slate-200 reveal block cursor-pointer">
+            <img src="assets/images/Gas-Distribution/Gas-Dis-1.jpg"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              alt="Gas Distribution" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-navy/90 via-black/40 to-transparent p-8 flex flex-col justify-end">
+              <h3 class="text-white text-xl font-bold mb-2 group-hover:text-brand-accent transition-colors">Gas
+                Distribution &rarr;</h3>
+              <p class="text-slate-300 text-sm">High-purity, leak-safe distribution networks.</p>
+            </div>
+          </a>
+
+          <a href="cleanrooms.html"
+            class="md:col-span-4 group relative overflow-hidden rounded-3xl bg-white shadow-sm border border-slate-200 reveal block cursor-pointer">
+            <img src="assets/images/Clean-Room-Projects/Clean-room-1.png"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              alt="Cleanroom" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-navy/90 via-black/40 to-transparent p-8 flex flex-col justify-end">
+              <h3 class="text-white text-xl font-bold mb-2 group-hover:text-brand-accent transition-colors">Cleanroom
+                Solutions &rarr;</h3>
+              <p class="text-slate-300 text-sm">Modular infrastructure for contamination control.</p>
+            </div>
+          </a>
+
+          <a href="frp-systems.html"
+            class="md:col-span-8 group relative overflow-hidden rounded-3xl bg-white shadow-sm border border-slate-200 reveal block cursor-pointer">
+            <img src="assets/images/FRPS-System/FRPS-1.png"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              alt="FRP Systems" />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-brand-navy/90 via-black/40 to-transparent p-8 flex flex-col justify-end">
+              <h3
+                class="text-white text-2xl font-bold mb-2 flex items-center gap-2 group-hover:text-brand-accent transition-colors">
+                FRP Engineering Systems <span
+                  class="hidden group-hover:inline-block transition-transform transform translate-x-2">&rarr;</span>
+              </h3>
+              <p class="text-slate-300 max-w-md">Corrosion-resistant ducting designed for extreme industrial
+                environments.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW SECTION: Lab Furniture Detail -->
+    <section class="py-24 bg-white overflow-hidden">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col lg:flex-row items-center gap-16">
+          <div class="lg:w-1/2 reveal">
+            <h2 class="text-4xl font-serif font-bold text-brand-navy mb-6 leading-tight">Advanced Modular <br /><span
+                class="text-brand-accent">Laboratory Furniture</span></h2>
+            <p class="text-slate-600 text-lg mb-8 leading-relaxed">
+              Our ergonomic and modular laboratory furniture systems are designed for maximum efficiency and compliance.
+              From C-Frame to Pedestal systems, we provide heavy-duty solutions with SEFA-compliant quality.
+            </p>
+            <ul class="space-y-4 mb-10">
+              <li class="flex items-center gap-3 text-slate-700 font-medium">
+                <svg class="w-6 h-6 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                SEFA Certified Work Surfaces
+              </li>
+              <li class="flex items-center gap-3 text-slate-700 font-medium">
+                <svg class="w-6 h-6 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                Chemical Resistant Epoxy Powder Coating
+              </li>
+              <li class="flex items-center gap-3 text-slate-700 font-medium">
+                <svg class="w-6 h-6 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                Modular Utility Distribution Systems
+              </li>
+            </ul>
+            <a href="contact.html"
+              class="inline-block px-8 py-3 bg-brand-navy text-white font-bold rounded-lg hover:bg-brand-accent transition-colors">Request
+              Catalog</a>
+          </div>
+          <div class="lg:w-1/2 grid grid-cols-2 gap-4 reveal">
+            <img src="assets/images/Lab-Furniture/Lab-Furniture-2.jpg"
+              class="rounded-2xl h-64 w-full object-cover shadow-lg" alt="Furniture Detail" />
+            <img src="assets/images/Lab-Furniture/Lab-Furniture-4.jpg"
+              class="rounded-2xl h-64 w-full object-cover shadow-lg mt-8" alt="Furniture Detail" />
+            <img src="assets/images/Lab-Furniture/Lab-Furniture-5.jpg"
+              class="rounded-2xl h-64 w-full object-cover shadow-lg" alt="Furniture Detail" />
+            <img src="assets/images/Lab-Furniture/Lab-Furniture-6.jpg"
+              class="rounded-2xl h-64 w-full object-cover shadow-lg mt-8" alt="Furniture Detail" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW SECTION: Engineering Showcase -->
+    <section class="py-24 bg-brand-navy text-white relative">
+      <div class="absolute inset-0 opacity-10 pointer-events-none">
+        <div class="h-full w-full"
+          style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 40px 40px;"></div>
+      </div>
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="flex flex-col md:flex-row justify-between items-center mb-16 gap-8 reveal">
+          <div class="max-w-xl">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold mb-4 italic">The Engineering Edge</h2>
+            <p class="text-slate-400 text-lg">Sophisticated utility distribution and corrosion-control systems for
+              high-stakes environments.</p>
+          </div>
+          <div class="flex gap-4">
+            <div class="text-center px-6 py-4 border border-white/10 rounded-2xl bg-white/5 backdrop-blur-sm">
+              <span class="text-3xl font-bold text-brand-accent flex justify-center items-center"><span
+                  class="counter-value" data-target="150">0</span>+</span>
+              <span class="text-xs uppercase tracking-widest text-slate-400 mt-1 block">Projects Done</span>
+            </div>
+            <div class="text-center px-6 py-4 border border-white/10 rounded-2xl bg-white/5 backdrop-blur-sm">
+              <span class="text-3xl font-bold text-brand-accent flex justify-center items-center"><span
+                  class="counter-value" data-target="100">0</span>%</span>
+              <span class="text-xs uppercase tracking-widest text-slate-400 mt-1 block">Compliance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+          <div class="group relative aspect-square overflow-hidden rounded-2xl border border-white/10">
+            <img src="assets/images/Gas-Distribution/Gas-Dis-2.jpg"
+              class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+              alt="Gas System" />
+            <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-brand-navy/90 to-transparent">
+              <p class="font-bold text-white uppercase tracking-tighter text-sm">Gas Distribution</p>
+            </div>
+          </div>
+          <div class="group relative aspect-square overflow-hidden rounded-2xl border border-white/10">
+            <img src="assets/images/Gas-Distribution/Gas-Dis-4.jpg"
+              class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+              alt="Gas System" />
+            <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-brand-navy/90 to-transparent">
+              <p class="font-bold text-white uppercase tracking-tighter text-sm">Laboratory Piping</p>
+            </div>
+          </div>
+          <div class="group relative aspect-square overflow-hidden rounded-2xl border border-white/10">
+            <img src="assets/images/FRPS-System/FRPS-2.jpg"
+              class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+              alt="FRP System" />
+            <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-brand-navy/90 to-transparent">
+              <p class="font-bold text-white uppercase tracking-tighter text-sm">FRP Scrubbers</p>
+            </div>
+          </div>
+          <div class="group relative aspect-square overflow-hidden rounded-2xl border border-white/10">
+            <img src="assets/images/FRPS-System/FRPS-3.jpg"
+              class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+              alt="FRP System" />
+            <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-brand-navy/90 to-transparent">
+              <p class="font-bold text-white uppercase tracking-tighter text-sm">Corrosion Ducting</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="py-24 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 reveal">
+          <div>
+            <h2 class="text-4xl font-serif font-bold text-brand-navy">Execution Captured.</h2>
+            <p class="text-slate-500 mt-2">A gallery of our recently completed high-spec projects.</p>
+          </div>
+          <a href="portfolio.html" class="text-brand-accent font-bold cursor-pointer hover:underline">View All Projects
+            &rarr;</a>
+        </div>
+
+        <div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+          <div class="break-inside-avoid reveal">
+            <img src="assets/images/Clean-Room-Projects/Clean-room-2.jpg"
+              class="w-full rounded-2xl shadow-md hover:shadow-xl transition-shadow" alt="Project" />
+          </div>
+          <div class="break-inside-avoid reveal">
+            <img src="assets/images/Clean-Room-Projects/Clean-room-3.png" class="w-full rounded-2xl shadow-md"
+              alt="Project" />
+          </div>
+          <div class="break-inside-avoid reveal">
+            <img src="assets/images/Clean-Room-Projects/Clean-room-4.jpg" class="w-full rounded-2xl shadow-md"
+              alt="Project" />
+          </div>
+          <div class="break-inside-avoid reveal">
+            <img src="assets/images/Clean-Room-Projects/Clean-room-13.jpg" class="w-full rounded-2xl shadow-md"
+              alt="Project" />
+          </div>
+          <div class="break-inside-avoid reveal">
+            <img src="assets/images/Clean-Room-Projects/Clean-room-15.jpg" class="w-full rounded-2xl shadow-md"
+              alt="Project" />
+          </div>
+          <div class="break-inside-avoid reveal">
+            <img src="assets/images/Clean-Room-Projects/Clean-room-9.png" class="w-full rounded-2xl shadow-md"
+              alt="Project" />
+          </div>
+          <div
+            class="break-inside-avoid reveal text-center p-8 bg-slate-50 rounded-2xl border-2 border-dashed border-slate-200">
+            <h4 class="text-xl font-bold text-brand-navy mb-2">And 50+ More Projects</h4>
+            <p class="text-slate-500 text-sm mb-4">Request our full portfolio PDF</p>
+            <a href="contact.html" class="text-brand-accent font-bold hover:underline">Get Portfolio &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="clients" class="py-24 bg-slate-50 overflow-hidden">
+      <div class="container mx-auto px-6 mb-12">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <h2 class="text-4xl font-serif font-bold text-brand-navy mb-4">Trusted By Industry Leaders</h2>
+          <p class="text-slate-500 text-lg">Proudly engineering complex infrastructure for India's top pharmaceutical
+            and biotech companies.</p>
+        </div>
+      </div>
+      <div class="relative w-full flex overflow-x-hidden group reveal">
+        <style>
+          @keyframes marquee {
+            0% {
+              transform: translateX(0);
+            }
+
+            100% {
+              transform: translateX(-100%);
+            }
+          }
+
+          .animate-marquee {
+            display: flex;
+            white-space: nowrap;
+            animation: marquee 30s linear infinite;
+          }
+
+          .group:hover .animate-marquee {
+            animation-play-state: paused;
+          }
+        </style>
+        <div class="animate-marquee gap-16 pr-16 items-center min-w-full shrink-0">
+          <img src="assets/images/Client-Logos/Client-1.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+          <img src="assets/images/Client-Logos/Client-2.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+          <img src="assets/images/Client-Logos/Client-3.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+          <img src="assets/images/Client-Logos/Client-4.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+          <img src="assets/images/Client-Logos/Client-5.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+          <img src="assets/images/Client-Logos/Client-6.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+        </div>
+        <!-- Duplicate for infinite effect -->
+        <div class="animate-marquee gap-16 pr-16 items-center min-w-full shrink-0" aria-hidden="true">
+          <img src="assets/images/Client-Logos/Client-1.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+          <img src="assets/images/Client-Logos/Client-2.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+          <img src="assets/images/Client-Logos/Client-3.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+          <img src="assets/images/Client-Logos/Client-4.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+          <img src="assets/images/Client-Logos/Client-5.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+          <img src="assets/images/Client-Logos/Client-6.jpg" alt="Client"
+            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+        </div>
+      </div>
+    </section>
+
+    <section id="infrastructure" class="py-24 bg-slate-50">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col lg:flex-row-reverse items-center gap-16 reveal">
+          <div class="lg:w-1/2">
+            <h2 class="text-4xl font-serif font-bold text-brand-navy mb-6 leading-tight">State-of-the-Art <br /><span
+                class="text-brand-accent">Infrastructure</span></h2>
+            <p class="text-slate-600 text-lg mb-8 leading-relaxed">
+              Our manufacturing facility in Bengaluru is equipped with precision machinery to ensure every piece of lab
+              furniture and cleanroom component meets international standards of safety and durability.
+            </p>
+            <div class="grid grid-cols-2 gap-8 mb-10">
+              <div>
+                <span class="block text-2xl font-bold text-brand-navy mb-1">ISO 9001</span>
+                <p class="text-slate-500 text-sm italic underline decoration-brand-accent">Quality Management</p>
+              </div>
+              <div>
+                <span class="block text-2xl font-bold text-brand-navy mb-1">SEFA</span>
+                <p class="text-slate-500 text-sm italic underline decoration-brand-accent">Safety Standards</p>
+              </div>
+            </div>
+          </div>
+          <div class="lg:w-1/2">
+            <div class="relative group">
+              <img src="assets/images/Clean-Room-Projects/Clean-room-11.png"
+                class="rounded-[2rem] shadow-2xl relative z-10" alt="Cleanroom Infrastructure" />
+              <div
+                class="absolute -bottom-6 -right-6 w-48 h-48 bg-brand-accent/20 rounded-full blur-3xl group-hover:bg-brand-accent/40 transition-colors">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-white border-y border-slate-100">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-3xl font-bold text-brand-navy mb-4">Technical Prowess</h2>
+          <p class="text-slate-500">Uncompromising quality across every specialized system.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 reveal">
+          <div
+            class="bg-slate-50 p-4 rounded-2xl group cursor-pointer border border-transparent hover:border-brand-accent/30 transition-all">
+            <img src="assets/images/Gas-Distribution/Gas-Dis-6.jpg"
+              class="w-full aspect-square object-cover rounded-xl mb-4 grayscale group-hover:grayscale-0 transition-all"
+              alt="Technical" />
+            <p class="text-center font-bold text-brand-navy text-sm uppercase tracking-wider">Gas Manifolds</p>
+          </div>
+          <div
+            class="bg-slate-50 p-4 rounded-2xl group cursor-pointer border border-transparent hover:border-brand-accent/30 transition-all">
+            <img src="assets/images/Lab-Furniture/Lab-Furniture-7.jpg"
+              class="w-full aspect-square object-cover rounded-xl mb-4 grayscale group-hover:grayscale-0 transition-all"
+              alt="Technical" />
+            <p class="text-center font-bold text-brand-navy text-sm uppercase tracking-wider">Modular Panels</p>
+          </div>
+          <div
+            class="bg-slate-50 p-4 rounded-2xl group cursor-pointer border border-transparent hover:border-brand-accent/30 transition-all">
+            <img src="assets/images/FRPS-System/FRPS-4.jpg"
+              class="w-full aspect-square object-cover rounded-xl mb-4 grayscale group-hover:grayscale-0 transition-all"
+              alt="Technical" />
+            <p class="text-center font-bold text-brand-navy text-sm uppercase tracking-wider">FRP Scrubbers</p>
+          </div>
+          <div
+            class="bg-slate-50 p-4 rounded-2xl group cursor-pointer border border-transparent hover:border-brand-accent/30 transition-all">
+            <img src="assets/images/Clean-Room-Projects/Clean-room-16.jpg"
+              class="w-full aspect-square object-cover rounded-xl mb-4 grayscale group-hover:grayscale-0 transition-all"
+              alt="Technical" />
+            <p class="text-center font-bold text-brand-navy text-sm uppercase tracking-wider">HVAC Integration</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-white px-4 md:px-6 overflow-hidden">
+      <div class="container mx-auto">
+        <div
+          class="bg-brand-navy rounded-[2rem] md:rounded-[3rem] p-8 md:p-20 relative overflow-hidden shadow-2xl reveal w-full">
+          <div
+            class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/3 w-96 h-96 bg-brand-accent opacity-20 blur-[100px] rounded-full">
+          </div>
+
+          <div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 class="text-4xl md:text-5xl font-serif font-bold text-white mb-6 leading-tight">Ready to upgrade your
+                facility?</h2>
+              <p class="text-slate-400 text-lg mb-8">Connect with our technical team to discuss your controlled
+                environment requirements.</p>
+              <div class="space-y-4">
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-accent">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                      <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                    </svg>
+                  </div>
+                  <span class="text-white text-lg">rrlabsolutions@gmail.com</span>
+                </div>
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-accent">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                      <path
+                        d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 005.47 5.47l.773-1.548a1 1 0 011.06-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+                      </path>
+                    </svg>
+                  </div>
+                  <span class="text-white text-lg">+91 9845755344</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-xl">
+              <a href="contact.html"
+                class="block w-full text-center bg-brand-accent text-white py-4 rounded-xl font-bold text-lg hover:shadow-lg hover:shadow-brand-accent/30 transition-all mb-4">Request
+                a Consultation</a>
+              <p class="text-slate-400 text-sm text-center">Typically responds within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-brand-navy pt-20 pb-10 border-t border-brand-blue/30 text-white mt-10">
+    <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+      <div class="md:col-span-2">
+        <a href="index.html" class="flex items-center gap-3 mb-6 group inline-flex">
+          <img src="assets/images/logo-bg.png" alt="RR Mark"
+            class="h-10 w-auto group-hover:rotate-6 transition-transform brightness-0 invert" />
+          <div class="flex flex-col">
+            <span class="font-extrabold text-xl tracking-tight text-white">RR LAB SOLUTIONS</span>
+            <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Engineering
+              Excellence</span>
+          </div>
+        </a>
+        <p class="text-slate-400 max-w-sm leading-relaxed mb-6">#218, 2nd Floor, 2nd Cross, Sachidananda Nagara, RR
+          Nagar, Benguluru - 560098</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-6 uppercase tracking-wider text-sm">Company</h4>
+        <ul class="space-y-4 text-slate-400">
+          <li><a href="index.html" class="hover:text-brand-accent transition-colors">Home</a></li>
+          <li><a href="about.html" class="hover:text-brand-accent transition-colors">About Us</a></li>
+          <li><a href="services.html" class="hover:text-brand-accent transition-colors">Expertise</a></li>
+          <li><a href="portfolio.html" class="hover:text-brand-accent transition-colors">Showcase</a></li>
+          <li><a href="clients.html" class="hover:text-brand-accent transition-colors">Clients</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-6 uppercase tracking-wider text-sm">Contact</h4>
+        <p class="text-slate-400 leading-relaxed mb-4">+91 9845755344<br />rrlabsolutions@gmail.com</p>
+        <a href="contact.html" class="text-brand-accent hover:text-white font-bold transition-colors">Get In Touch
+          &rarr;</a>
+      </div>
+    </div>
+    <div
+      class="container mx-auto px-6 pt-8 border-t border-brand-blue flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-sm">
+      <p>&copy; 2026 RR Lab Solutions. All rights reserved. <span
+          class="ml-2 font-medium text-slate-300 whitespace-nowrap">Crafted with
+          <span class="text-brand-accent">&hearts;</span> by <a href="https://www.tenspick.com" target="_blank"
+            class="text-brand-accent font-bold hover:text-white transition-colors underline decoration-brand-accent/50 underline-offset-4">tenspick</a></span>
+      </p>
+      <div class="flex gap-6">
+        <a href="privacy-policy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+        <a href="terms-conditions.html" class="hover:text-white transition-colors">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Intersection Observer for Reveal animations
+    const observerOptions = { threshold: 0.15 };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('header');
+      if (window.scrollY > 50) {
+        header.classList.add('shadow-md');
+      } else {
+        header.classList.remove('shadow-md');
+      }
+    });
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      mobileMenu.classList.toggle('flex');
+    });
+
+    // Close menu when clicking links
+    document.querySelectorAll('#mobileMenu a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Counter animations
+    const counterObserverOptions = { threshold: 0.5 };
+    const counterObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const target = entry.target;
+          const targetValue = parseInt(target.getAttribute('data-target'));
+          const duration = 2000; // ms
+          const stepTime = Math.abs(Math.floor(duration / targetValue));
+          let current = 0;
+          const timer = setInterval(() => {
+            current += Math.ceil(targetValue / (duration / 50));
+            if (current >= targetValue) {
+              target.innerText = targetValue;
+              clearInterval(timer);
+            } else {
+              target.innerText = current;
+            }
+          }, 50);
+          observer.unobserve(target);
+        }
+      });
+    }, counterObserverOptions);
+
+    document.querySelectorAll('.counter-value').forEach(el => counterObserver.observe(el));
+  </script>
+</body>
+
+</html>
