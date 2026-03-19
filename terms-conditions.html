@@ -47,16 +47,15 @@
     </style>
 </head>
 
-<body class="bg-white text-slate-900 font-sans antialiased">
-    <header class="fixed w-full z-50 transition-all duration-300 glass-nav border-b border-slate-100 py-4 shadow-sm">
-        <div class="container mx-auto px-6 flex justify-between items-center">
+<body class="bg-white text-slate-900 font-sans antialiased overflow-x-hidden">
+    <header class="fixed w-full z-50 transition-all duration-300 glass-nav border-b border-slate-100 py-2.5 md:py-4 shadow-sm">
+        <div class="container mx-auto px-4 md:px-6 flex justify-between items-center">
             <a href="index.html" class="flex items-center gap-3 group">
                 <img src="assets/images/logo-bg.png" alt="RR Mark"
-                    class="h-10 w-auto group-hover:rotate-6 transition-transform" />
+                    class="h-8 md:h-10 w-auto group-hover:rotate-6 transition-transform" />
                 <div class="flex flex-col">
-                    <span class="font-extrabold text-xl tracking-tight text-brand-navy">RR LAB SOLUTIONS</span>
-                    <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Engineering
-                        Excellence</span>
+                    <span class="font-extrabold text-base sm:text-lg md:text-xl tracking-tight text-brand-navy">RR LAB SOLUTIONS</span>
+                    <span class="hidden sm:block text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Laboratory Furniture &amp; Clean Room Projects</span>
                 </div>
             </a>
             <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
@@ -69,7 +68,7 @@
                     class="bg-brand-navy text-white px-6 py-2.5 rounded-full hover:bg-brand-accent transition-all shadow-lg hover:shadow-brand-accent/20 font-bold">Contact
                     Us</a>
             </nav>
-            <button id="menuToggle" class="md:hidden p-2 text-brand-navy">
+            <button id="menuToggle" class="md:hidden p-1.5 text-brand-navy">
                 <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7">
                     </path>
@@ -77,21 +76,24 @@
             </button>
         </div>
         <div id="mobileMenu"
-            class="hidden md:hidden fixed inset-0 z-40 bg-white pt-24 px-6 flex-col gap-6 h-screen overflow-y-auto w-full transition-transform transform">
+            class="hidden md:hidden fixed inset-0 z-40 bg-white pt-16 px-4 flex-col gap-2.5 h-screen overflow-y-auto w-full transition-transform transform">
+      <div class="flex justify-end mb-1">
+        <button id="mobileMenuClose" aria-label="Close menu" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-slate-200 text-brand-navy">&times;</button>
+      </div>
             <div class="flex flex-col gap-2">
                 <a href="index.html"
-                    class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Home</a>
+                    class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">Home</a>
                 <a href="about.html"
-                    class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">About Us</a>
+                    class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">About Us</a>
                 <a href="services.html"
-                    class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Expertise</a>
+                    class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">Expertise</a>
                 <a href="portfolio.html"
-                    class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Showcase</a>
+                    class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">Showcase</a>
                 <a href="clients.html"
-                    class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Clients</a>
+                    class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">Clients</a>
             </div>
             <a href="contact.html"
-                class="bg-brand-navy text-white text-center text-lg font-bold px-6 py-4 rounded-xl mt-4 shadow-xl">Contact
+                class="bg-brand-navy text-white text-center text-sm font-semibold px-5 py-2.5 rounded-lg mt-2.5 shadow-lg">Contact
                 Us</a>
         </div>
     </header>
@@ -149,11 +151,10 @@
             <div class="md:col-span-2">
                 <a href="index.html" class="flex items-center gap-3 mb-6 group inline-flex">
                     <img src="assets/images/logo-bg.png" alt="RR Mark"
-                        class="h-10 w-auto group-hover:rotate-6 transition-transform brightness-0 invert" />
+                        class="h-8 md:h-10 w-auto group-hover:rotate-6 transition-transform brightness-0 invert" />
                     <div class="flex flex-col">
-                        <span class="font-extrabold text-xl tracking-tight text-white">RR LAB SOLUTIONS</span>
-                        <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Engineering
-                            Excellence</span>
+                        <span class="font-extrabold text-base sm:text-lg md:text-xl tracking-tight text-white">RR LAB SOLUTIONS</span>
+                        <span class="hidden sm:block text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Laboratory Furniture &amp; Clean Room Projects</span>
                     </div>
                 </a>
                 <p class="text-slate-400 max-w-sm leading-relaxed mb-6">#218, 2nd Floor, 2nd Cross, Sachidananda Nagara,
@@ -194,9 +195,40 @@
     <script>
         const menuToggle = document.getElementById('menuToggle');
         const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuClose = document.getElementById('mobileMenuClose');
+
+        const openMobileMenu = () => {
+            mobileMenu.classList.remove('hidden');
+            mobileMenu.classList.add('flex');
+            document.body.classList.add('overflow-hidden');
+        };
+
+        const closeMobileMenu = () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenu.classList.remove('flex');
+            document.body.classList.remove('overflow-hidden');
+        };
+
         menuToggle.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-            mobileMenu.classList.toggle('flex');
+            if (mobileMenu.classList.contains('hidden')) {
+                openMobileMenu();
+            } else {
+                closeMobileMenu();
+            }
+        });
+
+        if (mobileMenuClose) {
+            mobileMenuClose.addEventListener('click', closeMobileMenu);
+        }
+
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 768) {
+                closeMobileMenu();
+            }
         });
     </script>
 </body>

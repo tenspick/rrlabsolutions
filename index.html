@@ -64,17 +64,16 @@
   </style>
 </head>
 
-<body class="bg-white text-slate-900 font-sans antialiased">
+<body class="bg-white text-slate-900 font-sans antialiased overflow-x-hidden">
 
   <header class="fixed w-full z-50 transition-all duration-300 glass-nav border-b border-slate-100">
-    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+    <div class="container mx-auto px-4 md:px-6 py-2.5 md:py-4 flex justify-between items-center">
       <a href="#top" class="flex items-center gap-3 group">
         <img src="assets/images/logo-bg.png" alt="RR Mark"
-          class="h-10 w-auto group-hover:rotate-6 transition-transform" />
+          class="h-8 md:h-10 w-auto group-hover:rotate-6 transition-transform" />
         <div class="flex flex-col">
-          <span class="font-extrabold text-xl tracking-tight text-brand-navy">RR LAB SOLUTIONS</span>
-          <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Engineering
-            Excellence</span>
+          <span class="font-extrabold text-base sm:text-lg md:text-xl tracking-tight text-brand-navy">RR LAB SOLUTIONS</span>
+          <span class="hidden sm:block text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Laboratory Furniture &amp; Clean Room Projects</span>
         </div>
       </a>
 
@@ -89,7 +88,7 @@
           Us</a>
       </nav>
 
-      <button id="menuToggle" class="md:hidden p-2 text-brand-navy">
+      <button id="menuToggle" class="md:hidden p-1.5 text-brand-navy">
         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
         </svg>
@@ -97,27 +96,30 @@
     </div>
 
     <div id="mobileMenu"
-      class="hidden md:hidden fixed inset-0 z-40 bg-white pt-24 px-6 flex-col gap-6 h-screen overflow-y-auto w-full transition-transform transform">
+      class="hidden md:hidden fixed inset-0 z-40 bg-white pt-16 px-4 flex-col gap-2.5 h-screen overflow-y-auto w-full transition-transform transform">
+      <div class="flex justify-end mb-1">
+        <button id="mobileMenuClose" aria-label="Close menu" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-slate-200 text-brand-navy">&times;</button>
+      </div>
       <div class="flex flex-col gap-2">
         <a href="index.html"
-          class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Home</a>
-        <a href="about.html" class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">About
+          class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">Home</a>
+        <a href="about.html" class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">About
           Us</a>
         <a href="services.html"
-          class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Expertise</a>
+          class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">Expertise</a>
         <a href="portfolio.html"
-          class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Showcase</a>
+          class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">Showcase</a>
         <a href="clients.html"
-          class="text-2xl font-serif font-bold py-3 border-b border-slate-100 text-brand-navy">Clients</a>
+          class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">Clients</a>
       </div>
       <a href="contact.html"
-        class="bg-brand-navy text-white text-center text-lg font-bold px-6 py-4 rounded-xl mt-4 shadow-xl">Contact
+        class="bg-brand-navy text-white text-center text-sm font-semibold px-5 py-2.5 rounded-lg mt-2.5 shadow-lg">Contact
         Us</a>
     </div>
   </header>
 
   <main id="top">
-    <section class="relative h-screen flex items-center overflow-hidden">
+    <section class="relative min-h-[80vh] md:h-screen flex items-center overflow-hidden">
       <div class="absolute inset-0 z-0">
         <video autoplay muted loop playsinline class="w-full h-full object-cover">
           <source src="assets/videos/hero.mp4" type="video/mp4" />
@@ -125,27 +127,27 @@
         <div class="absolute inset-0 hero-video-gradient"></div>
       </div>
 
-      <div class="container mx-auto px-6 relative z-10">
-        <div class="max-w-4xl reveal">
+      <div class="container mx-auto px-4 md:px-6 relative z-10">
+        <div class="max-w-3xl reveal">
           <span
-            class="inline-block px-4 py-1.5 mb-6 text-sm font-bold tracking-widest text-brand-accent bg-brand-accent/10 rounded-full">EST.
+            class="inline-block px-3 py-1 mb-4 text-xs sm:text-sm font-bold tracking-widest text-brand-accent bg-brand-accent/10 rounded-full">EST.
             2026 | ISO CERTIFIED</span>
-          <h1 class="text-5xl md:text-7xl font-serif text-white leading-tight mb-8">
+          <h1 class="text-4xl sm:text-5xl md:text-7xl font-serif text-white leading-tight mb-5 md:mb-8">
             Precision-Engineered <br />
-            <span class="italic text-brand-accent font-light text-4xl md:text-6xl text-white/90">Turnkey
+            <span class="italic text-brand-accent font-light text-3xl sm:text-4xl md:text-6xl text-white/90">Turnkey
               Solutions.</span>
           </h1>
-          <p class="text-xl text-slate-300 mb-10 max-w-2xl leading-relaxed">
+          <p class="text-base sm:text-lg md:text-xl text-slate-300 mb-6 md:mb-10 max-w-2xl leading-relaxed">
             Delivering world-class infrastructure for pharmaceutical, biotech, and research facilities across India.
             High-performance compliance meeting global standards.
           </p>
-          <div class="flex flex-wrap gap-4">
+          <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto">
             <a href="contact.html"
-              class="px-8 py-4 bg-brand-accent text-white font-bold rounded-xl hover:bg-white hover:text-brand-navy transition-all duration-300 transform hover:-translate-y-1">
+              class="w-full sm:w-auto text-center px-6 sm:px-8 py-3.5 sm:py-4 bg-brand-accent text-white text-sm sm:text-base font-bold rounded-xl hover:bg-white hover:text-brand-navy transition-all duration-300 transform hover:-translate-y-1">
               Start Your Project
             </a>
             <a href="portfolio.html"
-              class="px-8 py-4 bg-white/10 backdrop-blur-md text-white font-bold rounded-xl border border-white/20 hover:bg-white/20 transition-all">
+              class="w-full sm:w-auto text-center px-6 sm:px-8 py-3.5 sm:py-4 bg-white/10 backdrop-blur-md text-white text-sm sm:text-base font-bold rounded-xl border border-white/20 hover:bg-white/20 transition-all">
               Explore Showcase
             </a>
           </div>
@@ -417,32 +419,32 @@
         </style>
         <div class="animate-marquee gap-16 pr-16 items-center min-w-full shrink-0">
           <img src="assets/images/Client-Logos/Client-1.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
           <img src="assets/images/Client-Logos/Client-2.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
           <img src="assets/images/Client-Logos/Client-3.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
           <img src="assets/images/Client-Logos/Client-4.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
           <img src="assets/images/Client-Logos/Client-5.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
           <img src="assets/images/Client-Logos/Client-6.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
         </div>
         <!-- Duplicate for infinite effect -->
         <div class="animate-marquee gap-16 pr-16 items-center min-w-full shrink-0" aria-hidden="true">
           <img src="assets/images/Client-Logos/Client-1.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
           <img src="assets/images/Client-Logos/Client-2.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
           <img src="assets/images/Client-Logos/Client-3.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
           <img src="assets/images/Client-Logos/Client-4.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
           <img src="assets/images/Client-Logos/Client-5.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
           <img src="assets/images/Client-Logos/Client-6.jpg" alt="Client"
-            class="h-24 lg:h-32 w-auto object-contain opacity-60 grayscale hover:grayscale-0 hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
+            class="h-24 lg:h-32 w-auto object-contain opacity-60   hover:opacity-100 hover:scale-110 transition-all duration-500 shrink-0" />
         </div>
       </div>
     </section>
@@ -520,48 +522,45 @@
       </div>
     </section>
 
-    <section id="contact" class="py-24 bg-white px-4 md:px-6 overflow-hidden">
+    <section id="contact" class="py-16 md:py-24 bg-white px-4 md:px-6 overflow-hidden">
       <div class="container mx-auto">
         <div
-          class="bg-brand-navy rounded-[2rem] md:rounded-[3rem] p-8 md:p-20 relative overflow-hidden shadow-2xl reveal w-full">
+          class="bg-brand-navy rounded-xl md:rounded-[2rem] lg:rounded-[3rem] p-6 sm:p-8 md:p-16 lg:p-20 relative overflow-hidden shadow-2xl reveal w-full">
           <div
             class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/3 w-96 h-96 bg-brand-accent opacity-20 blur-[100px] rounded-full">
           </div>
 
-          <div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
+          <div class="relative z-10 grid md:grid-cols-2 gap-8 md:gap-12 items-center">
             <div>
-              <h2 class="text-4xl md:text-5xl font-serif font-bold text-white mb-6 leading-tight">Ready to upgrade your
-                facility?</h2>
-              <p class="text-slate-400 text-lg mb-8">Connect with our technical team to discuss your controlled
-                environment requirements.</p>
-              <div class="space-y-4">
-                <div class="flex items-center gap-4">
-                  <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-accent">
-                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+              <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif font-bold text-white mb-4 md:mb-6 leading-tight">Ready to upgrade your facility?</h2>
+              <p class="text-sm sm:text-base md:text-lg text-slate-400 mb-6 md:mb-8">Connect with our technical team to discuss your controlled environment requirements.</p>
+              <div class="space-y-3 md:space-y-4">
+                <div class="flex items-center gap-3 md:gap-4">
+                  <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-accent flex-shrink-0">
+                    <svg class="w-5 h-5 md:w-6 md:h-6" fill="currentColor" viewBox="0 0 20 20">
                       <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
                       <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
                     </svg>
                   </div>
-                  <span class="text-white text-lg">rrlabsolutions@gmail.com</span>
+                  <span class="text-white text-sm sm:text-base md:text-lg break-words">rrlabsolutions@gmail.com</span>
                 </div>
-                <div class="flex items-center gap-4">
-                  <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-accent">
-                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                <div class="flex items-center gap-3 md:gap-4">
+                  <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-accent flex-shrink-0">
+                    <svg class="w-5 h-5 md:w-6 md:h-6" fill="currentColor" viewBox="0 0 20 20">
                       <path
                         d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 005.47 5.47l.773-1.548a1 1 0 011.06-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
                       </path>
                     </svg>
                   </div>
-                  <span class="text-white text-lg">+91 9845755344</span>
+                  <span class="text-white text-sm sm:text-base md:text-lg">+91 9845755344</span>
                 </div>
               </div>
             </div>
 
-            <div class="bg-white p-8 rounded-3xl shadow-xl">
+            <div class="bg-white p-6 sm:p-8 rounded-2xl md:rounded-3xl shadow-xl">
               <a href="contact.html"
-                class="block w-full text-center bg-brand-accent text-white py-4 rounded-xl font-bold text-lg hover:shadow-lg hover:shadow-brand-accent/30 transition-all mb-4">Request
-                a Consultation</a>
-              <p class="text-slate-400 text-sm text-center">Typically responds within 24 hours.</p>
+                class="block w-full text-center bg-brand-accent text-white py-3 sm:py-4 rounded-lg md:rounded-xl font-bold text-sm sm:text-base md:text-lg hover:shadow-lg hover:shadow-brand-accent/30 transition-all mb-3 md:mb-4">Request a Consultation</a>
+              <p class="text-slate-400 text-xs sm:text-sm text-center">Typically responds within 24 hours.</p>
             </div>
           </div>
         </div>
@@ -574,11 +573,10 @@
       <div class="md:col-span-2">
         <a href="index.html" class="flex items-center gap-3 mb-6 group inline-flex">
           <img src="assets/images/logo-bg.png" alt="RR Mark"
-            class="h-10 w-auto group-hover:rotate-6 transition-transform brightness-0 invert" />
+            class="h-8 md:h-10 w-auto group-hover:rotate-6 transition-transform brightness-0 invert" />
           <div class="flex flex-col">
-            <span class="font-extrabold text-xl tracking-tight text-white">RR LAB SOLUTIONS</span>
-            <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Engineering
-              Excellence</span>
+            <span class="font-extrabold text-base sm:text-lg md:text-xl tracking-tight text-white">RR LAB SOLUTIONS</span>
+            <span class="hidden sm:block text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Laboratory Furniture &amp; Clean Room Projects</span>
           </div>
         </a>
         <p class="text-slate-400 max-w-sm leading-relaxed mb-6">#218, 2nd Floor, 2nd Cross, Sachidananda Nagara, RR
@@ -640,12 +638,42 @@
 
     // Mobile Menu Toggle
     const menuToggle = document.getElementById('menuToggle');
-    const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileMenuClose = document.getElementById('mobileMenuClose');
 
-    menuToggle.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-      mobileMenu.classList.toggle('flex');
-    });
+        const openMobileMenu = () => {
+            mobileMenu.classList.remove('hidden');
+            mobileMenu.classList.add('flex');
+            document.body.classList.add('overflow-hidden');
+        };
+
+        const closeMobileMenu = () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenu.classList.remove('flex');
+            document.body.classList.remove('overflow-hidden');
+        };
+
+        menuToggle.addEventListener('click', () => {
+            if (mobileMenu.classList.contains('hidden')) {
+                openMobileMenu();
+            } else {
+                closeMobileMenu();
+            }
+        });
+
+        if (mobileMenuClose) {
+            mobileMenuClose.addEventListener('click', closeMobileMenu);
+        }
+
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 768) {
+                closeMobileMenu();
+            }
+        });
 
     // Close menu when clicking links
     document.querySelectorAll('#mobileMenu a').forEach(link => {
