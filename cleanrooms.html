@@ -38,6 +38,19 @@
             opacity: 1;
             transform: translateY(0);
         }
+
+        .panel-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .panel-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(59, 130, 246, 0.12);
+        }
+
+        .panel-icon-ring {
+            background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+        }
     </style>
 </head>
 
@@ -154,6 +167,167 @@
                         Facility Assessment</a>
                 </div>
             </div>
+
+            <!-- ═══════════════════════════════════════════════════════
+                 PANEL TYPES SECTION — added
+            ════════════════════════════════════════════════════════════ -->
+            <div class="mt-24 reveal">
+                <!-- Section header -->
+                <div class="text-center mb-14">
+                    <span class="inline-block text-brand-accent font-semibold text-sm uppercase tracking-widest mb-3">Panel Systems</span>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-brand-navy mb-4">Cleanroom Panel Types</h2>
+                    <div class="h-1 w-16 bg-brand-accent mx-auto rounded-full mb-5"></div>
+                    <p class="text-slate-500 max-w-2xl mx-auto leading-relaxed">
+                        Choose from our full range of industry-certified wall and ceiling panel solutions — each engineered for airtight performance, cGMP compliance, and long-term durability.
+                    </p>
+                </div>
+
+                <!-- Panel cards grid -->
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+
+                    <!-- 1. Powder Coated Panels -->
+                    <div class="panel-card bg-white border border-slate-200 rounded-2xl p-7 flex flex-col items-start shadow-sm">
+                        <div class="panel-icon-ring w-14 h-14 rounded-xl flex items-center justify-center mb-5">
+                            <!-- Paint brush icon -->
+                            <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 0 0-5.78 1.128 2.25 2.25 0 0 1-2.4 2.245 4.5 4.5 0 0 0 8.4-2.245c0-.399-.078-.78-.22-1.128ZM15 6l-8.47 8.47M15 6l2.25-2.25a2.121 2.121 0 0 1 3 3L18 9l-3-3Z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-bold text-brand-navy text-lg mb-2">Powder Coated Panels</h4>
+                        <p class="text-slate-500 text-sm leading-relaxed flex-1">
+                            Electrostatically applied epoxy-polyester finish over mild steel. Provides exceptional corrosion resistance, smooth flush surfaces, and a wide colour palette — ideal for ISO Class 7 &amp; 8 environments.
+                        </p>
+                        <span class="mt-5 inline-block text-xs font-semibold uppercase tracking-wider text-brand-accent bg-blue-50 px-3 py-1 rounded-full">ISO Class 7–8</span>
+                    </div>
+
+                    <!-- 2. PPGI Panels -->
+                    <div class="panel-card bg-white border border-slate-200 rounded-2xl p-7 flex flex-col items-start shadow-sm">
+                        <div class="panel-icon-ring w-14 h-14 rounded-xl flex items-center justify-center mb-5">
+                            <!-- Layers / laminate icon -->
+                            <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 7.5 3 12l3.75 4.5M17.25 7.5 21 12l-3.75 4.5M9 21 12 3l3 18"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-bold text-brand-navy text-lg mb-2">PPGI Panels</h4>
+                        <p class="text-slate-500 text-sm leading-relaxed flex-1">
+                            Pre-Painted Galvanised Iron panels with factory-applied polymer coating on zinc-coated steel. Delivers superior moisture and chemical resistance with high structural rigidity — suited for humid or temperature-sensitive rooms.
+                        </p>
+                        <span class="mt-5 inline-block text-xs font-semibold uppercase tracking-wider text-brand-accent bg-blue-50 px-3 py-1 rounded-full">Moisture Resistant</span>
+                    </div>
+
+                    <!-- 3. PUF Panels -->
+                    <div class="panel-card bg-white border border-slate-200 rounded-2xl p-7 flex flex-col items-start shadow-sm">
+                        <div class="panel-icon-ring w-14 h-14 rounded-xl flex items-center justify-center mb-5">
+                            <!-- Snowflake / insulation icon -->
+                            <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M3 12h18M5.636 5.636l12.728 12.728M18.364 5.636 5.636 18.364"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-bold text-brand-navy text-lg mb-2">PUF Panels</h4>
+                        <p class="text-slate-500 text-sm leading-relaxed flex-1">
+                            Polyurethane Foam core panels sandwiched between metal skins. Outstanding thermal insulation (low U-value), lightweight construction, and excellent sound attenuation — perfect for controlled-temperature cleanrooms and cold storage labs.
+                        </p>
+                        <span class="mt-5 inline-block text-xs font-semibold uppercase tracking-wider text-brand-accent bg-blue-50 px-3 py-1 rounded-full">Thermal Insulation</span>
+                    </div>
+
+                    <!-- 4. Relay (RALW) Panels -->
+                    <div class="panel-card bg-white border border-slate-200 rounded-2xl p-7 flex flex-col items-start shadow-sm">
+                        <div class="panel-icon-ring w-14 h-14 rounded-xl flex items-center justify-center mb-5">
+                            <!-- Grid / tile icon -->
+                            <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6ZM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25ZM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6ZM13.5 15.75a2.25 2.25 0 0 1 2.25-2.25H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25Z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-bold text-brand-navy text-lg mb-2">Relay Panels</h4>
+                        <p class="text-slate-500 text-sm leading-relaxed flex-1">
+                            Rock-wool or aluminium-laminate core relay panels engineered for fire-resistance and enhanced acoustic performance. Their interlocking cam-lock joints ensure rapid assembly with zero-gap sealing — widely specified for pharmaceutical and biotech facilities.
+                        </p>
+                        <span class="mt-5 inline-block text-xs font-semibold uppercase tracking-wider text-brand-accent bg-blue-50 px-3 py-1 rounded-full">Fire Resistant</span>
+                    </div>
+
+                    <!-- 5. SS Panels -->
+                    <div class="panel-card bg-white border border-slate-200 rounded-2xl p-7 flex flex-col items-start shadow-sm">
+                        <div class="panel-icon-ring w-14 h-14 rounded-xl flex items-center justify-center mb-5">
+                            <!-- Shield / stainless icon -->
+                            <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-bold text-brand-navy text-lg mb-2">SS Panels</h4>
+                        <p class="text-slate-500 text-sm leading-relaxed flex-1">
+                            Grade 304 / 316 Stainless Steel panels with electropolished or satin finish. Completely non-porous, non-particle-shedding, and resistant to aggressive cleaning agents — the gold standard for ISO Class 4–6 and sterile manufacturing environments.
+                        </p>
+                        <span class="mt-5 inline-block text-xs font-semibold uppercase tracking-wider text-brand-accent bg-blue-50 px-3 py-1 rounded-full">ISO Class 4–6</span>
+                    </div>
+
+                </div><!-- /grid -->
+
+                <!-- Comparison table -->
+                <div class="mt-14 overflow-x-auto rounded-2xl border border-slate-200 shadow-sm reveal">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-brand-navy text-white">
+                            <tr>
+                                <th class="px-6 py-4 font-semibold rounded-tl-2xl">Panel Type</th>
+                                <th class="px-6 py-4 font-semibold">Core Material</th>
+                                <th class="px-6 py-4 font-semibold">Key Strength</th>
+                                <th class="px-6 py-4 font-semibold">Best For</th>
+                                <th class="px-6 py-4 font-semibold rounded-tr-2xl">ISO Class Suitability</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            <tr class="bg-white hover:bg-blue-50/40 transition-colors">
+                                <td class="px-6 py-4 font-semibold text-brand-navy">Powder Coated</td>
+                                <td class="px-6 py-4 text-slate-600">Mild Steel + Epoxy coat</td>
+                                <td class="px-6 py-4 text-slate-600">Cost-effective, wide colour range</td>
+                                <td class="px-6 py-4 text-slate-600">General purpose labs</td>
+                                <td class="px-6 py-4"><span class="bg-blue-100 text-brand-accent font-semibold px-3 py-1 rounded-full text-xs">ISO 7–8</span></td>
+                            </tr>
+                            <tr class="bg-slate-50/60 hover:bg-blue-50/40 transition-colors">
+                                <td class="px-6 py-4 font-semibold text-brand-navy">PPGI</td>
+                                <td class="px-6 py-4 text-slate-600">Galvanised Steel + Polymer</td>
+                                <td class="px-6 py-4 text-slate-600">Moisture &amp; chemical resistance</td>
+                                <td class="px-6 py-4 text-slate-600">Humid / wet process rooms</td>
+                                <td class="px-6 py-4"><span class="bg-blue-100 text-brand-accent font-semibold px-3 py-1 rounded-full text-xs">ISO 6–8</span></td>
+                            </tr>
+                            <tr class="bg-white hover:bg-blue-50/40 transition-colors">
+                                <td class="px-6 py-4 font-semibold text-brand-navy">PUF</td>
+                                <td class="px-6 py-4 text-slate-600">Polyurethane Foam core</td>
+                                <td class="px-6 py-4 text-slate-600">Superior thermal insulation</td>
+                                <td class="px-6 py-4 text-slate-600">Cold storage, temperature-controlled</td>
+                                <td class="px-6 py-4"><span class="bg-blue-100 text-brand-accent font-semibold px-3 py-1 rounded-full text-xs">ISO 6–8</span></td>
+                            </tr>
+                            <tr class="bg-slate-50/60 hover:bg-blue-50/40 transition-colors">
+                                <td class="px-6 py-4 font-semibold text-brand-navy">Relay</td>
+                                <td class="px-6 py-4 text-slate-600">Rock-wool / Al-laminate</td>
+                                <td class="px-6 py-4 text-slate-600">Fire-rated, acoustic, cam-lock joints</td>
+                                <td class="px-6 py-4 text-slate-600">Pharma &amp; biotech cleanrooms</td>
+                                <td class="px-6 py-4"><span class="bg-blue-100 text-brand-accent font-semibold px-3 py-1 rounded-full text-xs">ISO 5–7</span></td>
+                            </tr>
+                            <tr class="bg-white hover:bg-blue-50/40 transition-colors">
+                                <td class="px-6 py-4 font-semibold text-brand-navy rounded-bl-2xl">SS Panels</td>
+                                <td class="px-6 py-4 text-slate-600">SS 304 / 316 Stainless</td>
+                                <td class="px-6 py-4 text-slate-600">Non-porous, electropolished, sterilisable</td>
+                                <td class="px-6 py-4 text-slate-600">Sterile mfg, aseptic filling</td>
+                                <td class="px-6 py-4 rounded-br-2xl"><span class="bg-blue-100 text-brand-accent font-semibold px-3 py-1 rounded-full text-xs">ISO 4–6</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div><!-- /table -->
+
+                <!-- CTA strip -->
+                <div class="mt-12 bg-brand-navy rounded-2xl p-10 flex flex-col md:flex-row items-center justify-between gap-6 reveal">
+                    <div>
+                        <h3 class="text-white text-2xl font-serif font-bold mb-2">Not sure which panel suits your facility?</h3>
+                        <p class="text-slate-400 text-sm">Our engineers will assess your ISO class, process requirements, and budget to recommend the optimal panel system.</p>
+                    </div>
+                    <a href="contact.html"
+                        class="shrink-0 bg-brand-accent text-white font-bold px-8 py-4 rounded-xl hover:bg-white hover:text-brand-navy transition-all shadow-lg whitespace-nowrap">
+                        Get a Free Consultation
+                    </a>
+                </div>
+
+            </div><!-- /panel section -->
+
         </div>
     </main>
 
