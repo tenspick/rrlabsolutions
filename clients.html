@@ -48,14 +48,26 @@
 
         /* Floating badge animation */
         @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-8px); }
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-8px);
+            }
         }
 
         /* Marquee scroll */
         @keyframes marquee {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
         }
 
         .marquee-track {
@@ -69,8 +81,13 @@
 
         /* Shimmer effect on hover */
         @keyframes shimmer {
-            0% { background-position: -200% center; }
-            100% { background-position: 200% center; }
+            0% {
+                background-position: -200% center;
+            }
+
+            100% {
+                background-position: 200% center;
+            }
         }
 
         /* Zoom in hover for client logo cards */
@@ -81,7 +98,7 @@
 
         .client-card:hover {
             transform: translateY(-10px) scale(1.03);
-            box-shadow: 0 30px 60px rgba(59, 130, 246, 0.15), 0 10px 30px rgba(0,0,0,0.08);
+            box-shadow: 0 30px 60px rgba(59, 130, 246, 0.15), 0 10px 30px rgba(0, 0, 0, 0.08);
         }
 
         .client-card:hover .logo-img {
@@ -130,7 +147,7 @@
 
         .testimonial-card:hover {
             transform: translateY(-6px) scale(1.015);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
         }
 
         /* CTA badge float */
@@ -149,7 +166,7 @@
             inset: 0;
             border-radius: inherit;
             padding: 1.5px;
-            background: linear-gradient(135deg, transparent 40%, rgba(59,130,246,0.4) 50%, transparent 60%);
+            background: linear-gradient(135deg, transparent 40%, rgba(59, 130, 246, 0.4) 50%, transparent 60%);
             background-size: 200%;
             -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
             -webkit-mask-composite: xor;
@@ -170,7 +187,7 @@
 
         .btn-zoom:hover {
             transform: scale(1.07);
-            box-shadow: 0 12px 30px rgba(59,130,246,0.35);
+            box-shadow: 0 12px 30px rgba(59, 130, 246, 0.35);
         }
 
         .btn-zoom:active {
@@ -301,55 +318,69 @@
                     class="stat-card shine-border bg-white rounded-2xl p-7 text-center border border-slate-100 shadow-sm">
                     <div class="text-4xl font-extrabold text-brand-navy mb-1">100<span
                             class="text-brand-accent">%</span></div>
-                    <p class="text-sm text-slate-500 font-medium uppercase tracking-wide">Coustomer Satisifaction</p>
+                    <p class="text-sm text-slate-500 font-medium uppercase tracking-wide">Customer Satisfaction</p>
                 </div>
 
             </div>
 
 
-            <!-- Client Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+            <!-- CLIENT GRID -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 mt-12 px-6">
+
                 <div
-                    class="client-card shine-border bg-white p-10 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center justify-center text-center">
-                    <img src="assets/images/Client-Logos/Client-1.jpg" alt="Client"
-                        class="logo-img h-40 object-contain mb-6" />
-                </div>
-                <div
-                    class="client-card shine-border bg-white p-10 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center justify-center text-center">
-                    <img src="assets/images/Client-Logos/Client-2.jpg" alt="Client"
-                        class="logo-img h-40 object-contain mb-6" />
-                </div>
-                <div
-                    class="client-card shine-border bg-white p-10 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center justify-center text-center">
-                    <img src="assets/images/Client-Logos/Client-3.jpg" alt="Client"
-                        class="logo-img h-40 object-contain mb-6" />
-                </div>
-                <div
-                    class="client-card shine-border bg-white p-10 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center justify-center text-center">
-                    <img src="assets/images/Client-Logos/Client-4.jpg" alt="Client"
-                        class="logo-img h-40 object-contain mb-6" />
-                </div>
-                <div
-                    class="client-card shine-border bg-white p-10 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center justify-center text-center">
-                    <img src="assets/images/Client-Logos/Client-5.jpg" alt="Client"
-                        class="logo-img h-40 object-contain mb-6" />
-                </div>
-                <div
-                    class="client-card shine-border bg-white p-10 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center justify-center text-center">
-                    <img src="assets/images/Client-Logos/Client-6.jpg" alt="Client"
-                        class="logo-img h-40 object-contain mb-6" />
+                    class="client-card bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex items-center justify-center h-64">
+                    <img loading="lazy" src="assets/images/clients/anandateertha.png" alt="Ananda Teertha"
+                        class="logo-img max-h-full max-w-full object-contain" />
                 </div>
 
-                <!-- Extra block -->
                 <div
-                    class="bg-brand-navy p-10 rounded-2xl shadow-lg border border-brand-blue flex flex-col items-center justify-center text-center reveal md:col-span-2 lg:col-span-3">
+                    class="client-card bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex items-center justify-center h-64">
+                    <img loading="lazy" src="assets/images/clients/bioneeds.png" alt="Bioneeds"
+                        class="logo-img max-h-full max-w-full object-contain" />
+                </div>
+
+                <div
+                    class="client-card bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex items-center justify-center h-64">
+                    <img loading="lazy" src="assets/images/clients/hmel.png" alt="HMEL"
+                        class="logo-img max-h-full max-w-full object-contain" />
+                </div>
+
+                <div
+                    class="client-card bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex items-center justify-center h-64">
+                    <img loading="lazy" src="assets/images/clients/kempvillebeverages.png" alt="Kempville Beverages"
+                        class="logo-img max-h-full max-w-full object-contain" />
+                </div>
+
+                <div
+                    class="client-card bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex items-center justify-center h-64">
+                    <img loading="lazy" src="assets/images/clients/onesource.png" alt="OneSource"
+                        class="logo-img max-h-full max-w-full object-contain" />
+                </div>
+
+                <div
+                    class="client-card bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex items-center justify-center h-64">
+                    <img loading="lazy" src="assets/images/clients/stringbio.png" alt="String Bio"
+                        class="logo-img max-h-full max-w-full object-contain" />
+                </div>
+
+                <div
+                    class="client-card bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex items-center justify-center h-64">
+                    <img loading="lazy" src="assets/images/clients/woodjraft11.jpeg" alt="Woodkraft"
+                        class="logo-img max-h-full max-w-full object-contain" />
+                </div>
+
+                <!-- CTA block -->
+                <div
+                    class="bg-brand-navy p-8 rounded-2xl shadow-lg border border-brand-blue flex flex-col items-center justify-center text-center h-64 reveal">
                     <div
-                        class="float-badge inline-block bg-brand-accent/20 rounded-full px-4 py-1.5 text-brand-accent text-xs font-bold uppercase tracking-widest mb-4">
-                        Growing Network</div>
-                    <h3 class="font-serif font-bold text-2xl text-white mb-2">And Many More</h3>
+                        class="float-badge inline-block bg-brand-accent/20 rounded-full px-3 py-1 text-brand-accent text-[10px] font-bold uppercase tracking-widest mb-3">
+                        Growing Network
+                    </div>
+                    <h3 class="font-serif font-bold text-lg text-white mb-3 leading-tight">And Many More</h3>
                     <a href="contact.html"
-                        class="btn-zoom inline-block px-6 py-3 bg-brand-accent text-white font-bold rounded-lg hover:bg-white hover:text-brand-navy transition-colors">Become
-                        A Client</a>
+                        class="btn-zoom inline-block px-4 py-2 bg-brand-accent text-white text-xs font-bold rounded-lg hover:bg-white hover:text-brand-navy transition-colors">
+                        Become A Client
+                    </a>
                 </div>
             </div>
 
