@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en" class="scroll-smooth">
 
 <head>
@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet" />
     <script>
         tailwind.config = {
@@ -22,7 +22,7 @@
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
-                        serif: ['Playfair Display', 'serif'],
+                        serif: ['SF Pro Display', 'sans-serif'],
                     },
                 }
             }
@@ -49,14 +49,18 @@
 </head>
 
 <body class="bg-white text-slate-900 font-sans antialiased overflow-x-hidden">
-    <header class="fixed w-full z-50 transition-all duration-300 glass-nav border-b border-slate-100 py-2.5 md:py-4 shadow-sm">
+    <header
+        class="fixed w-full z-50 transition-all duration-300 glass-nav border-b border-slate-100 py-2.5 md:py-4 shadow-sm">
         <div class="container mx-auto px-4 md:px-6 flex justify-between items-center">
             <a href="index.html" class="flex items-center gap-3 group">
-                <img src="assets/images/logo-bg.png" alt="RR Mark"
+                <img src="assets/images/logo-bg.webp" alt="RR Mark"
                     class="h-8 md:h-10 w-auto group-hover:rotate-6 transition-transform" />
                 <div class="flex flex-col">
-                    <span class="font-extrabold text-base sm:text-lg md:text-xl tracking-tight text-brand-navy">RR LAB SOLUTIONS</span>
-                    <span class="hidden sm:block text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Laboratory Furniture &amp; Clean Room Projects</span>
+                    <span class="font-extrabold text-base sm:text-lg md:text-xl tracking-tight text-brand-navy">RR LAB
+                        SOLUTIONS</span>
+                    <span
+                        class="hidden sm:block text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Laboratory
+                        Furniture &amp; Clean Room Projects</span>
                 </div>
             </a>
             <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
@@ -78,14 +82,16 @@
         </div>
         <div id="mobileMenu"
             class="hidden md:hidden fixed inset-0 z-40 bg-white pt-16 px-4 flex-col gap-2.5 h-screen overflow-y-auto w-full transition-transform transform">
-      <div class="flex justify-end mb-1">
-        <button id="mobileMenuClose" aria-label="Close menu" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-slate-200 text-brand-navy">&times;</button>
-      </div>
+            <div class="flex justify-end mb-1">
+                <button id="mobileMenuClose" aria-label="Close menu"
+                    class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-slate-200 text-brand-navy">&times;</button>
+            </div>
             <div class="flex flex-col gap-2">
                 <a href="index.html"
                     class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">Home</a>
                 <a href="about.html"
-                    class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">About Us</a>
+                    class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">About
+                    Us</a>
                 <a href="services.html"
                     class="text-base font-serif font-semibold py-1.5 border-b border-slate-100 text-brand-navy">Expertise</a>
                 <a href="portfolio.html"
@@ -121,7 +127,8 @@
                         <div class="flex items-start gap-4">
                             <div
                                 class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-accent shrink-0">
-                                <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                         d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
                                     </path>
@@ -131,7 +138,8 @@
                             </div>
                             <div>
                                 <h4 class="font-bold text-base md:text-lg mb-1 text-slate-100">Corporate Office</h4>
-                                <p class="text-slate-300 text-sm md:text-base leading-relaxed">#218, 2nd Floor, 2nd Cross,<br />Sachidananda
+                                <p class="text-slate-300 text-sm md:text-base leading-relaxed">#218, 2nd Floor, 2nd
+                                    Cross,<br />Sachidananda
                                     Nagara, RR Nagar,<br />Benguluru - 560098</p>
                             </div>
                         </div>
@@ -162,15 +170,18 @@
                             <div>
                                 <h4 class="font-bold text-base md:text-lg mb-1 text-slate-100\">Phone / WhatsApp</h4>
                                 <a href="tel:+919845755344"
-                                    class="text-slate-300 hover:text-white transition-colors block text-sm md:text-base\">+91 9845755344</a>
+                                    class="text-slate-300 hover:text-white transition-colors block text-sm md:text-base\">+91
+                                    9845755344</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Form -->
-                <div class="bg-slate-50 p-6 sm:p-8 md:p-12 lg:p-14 rounded-xl md:rounded-[2rem] lg:rounded-[3rem] shadow-sm border border-slate-200">
-                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-brand-navy mb-6 md:mb-8">Send an Inquiry</h2>
+                <div
+                    class="bg-slate-50 p-6 sm:p-8 md:p-12 lg:p-14 rounded-xl md:rounded-[2rem] lg:rounded-[3rem] shadow-sm border border-slate-200">
+                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-brand-navy mb-6 md:mb-8">Send an Inquiry
+                    </h2>
                     <form id="contactForm" class="space-y-4 md:space-y-6">
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                             <div>
@@ -180,7 +191,8 @@
                                     required placeholder="Enter your name">
                             </div>
                             <div>
-                                <label class="block text-xs md:text-sm font-bold text-slate-700 mb-2">Company Name</label>
+                                <label class="block text-xs md:text-sm font-bold text-slate-700 mb-2">Company
+                                    Name</label>
                                 <input type="text" id="entryCompany"
                                     class="w-full bg-white border border-slate-300 rounded-lg px-4 py-2.5 md:py-3 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all text-sm"
                                     placeholder="Enter your company">
@@ -188,30 +200,33 @@
                         </div>
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                             <div>
-                                <label class="block text-xs md:text-sm font-bold text-slate-700 mb-2">Email Address</label>
+                                <label class="block text-xs md:text-sm font-bold text-slate-700 mb-2">Email
+                                    Address</label>
                                 <input type="email" id="entryEmail"
                                     class="w-full bg-white border border-slate-300 rounded-lg px-4 py-2.5 md:py-3 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all text-sm"
                                     required placeholder="Enter your email">
                             </div>
                             <div>
-                                <label class="block text-xs md:text-sm font-bold text-slate-700 mb-2">Phone Number</label>
+                                <label class="block text-xs md:text-sm font-bold text-slate-700 mb-2">Phone
+                                    Number</label>
                                 <input type="tel" id="entryPhone"
                                     class="w-full bg-white border border-slate-300 rounded-lg px-4 py-2.5 md:py-3 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all text-sm"
                                     placeholder="Enter your phone">
                             </div>
                         </div>
                         <div>
-                            <label class="block text-xs md:text-sm font-bold text-slate-700 mb-2">Project Requirements</label>
+                            <label class="block text-xs md:text-sm font-bold text-slate-700 mb-2">Project
+                                Requirements</label>
                             <textarea id="entryMessage" rows="5"
                                 class="w-full bg-white border border-slate-300 rounded-lg px-4 py-2.5 md:py-3 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-all text-sm"
-                                required
-                                placeholder="Enter your requirements..."></textarea>
+                                required placeholder="Enter your requirements..."></textarea>
                         </div>
                         <button type="submit"
                             class="w-full bg-brand-navy text-white text-base md:text-lg font-bold py-3 md:py-4 rounded-lg md:rounded-xl hover:bg-brand-accent transition-colors shadow-lg hover:shadow-brand-accent/30">
                             Submit Inquiry
                         </button>
-                        <p class="text-xs text-center text-slate-500 mt-3 md:mt-4">By clicking submit, your default email client
+                        <p class="text-xs text-center text-slate-500 mt-3 md:mt-4">By clicking submit, your default
+                            email client
                             will open with the formatted details.</p>
                     </form>
                 </div>
@@ -223,11 +238,14 @@
         <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
             <div class="md:col-span-2">
                 <a href="index.html" class="flex items-center gap-3 mb-6 group inline-flex">
-                    <img src="assets/images/logo-bg.png" alt="RR Mark"
+                    <img src="assets/images/logo-bg.webp" alt="RR Mark"
                         class="h-8 md:h-10 w-auto group-hover:rotate-6 transition-transform brightness-0 invert" />
                     <div class="flex flex-col">
-                        <span class="font-extrabold text-base sm:text-lg md:text-xl tracking-tight text-white">RR LAB SOLUTIONS</span>
-                        <span class="hidden sm:block text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Laboratory Furniture &amp; Clean Room Projects</span>
+                        <span class="font-extrabold text-base sm:text-lg md:text-xl tracking-tight text-white">RR LAB
+                            SOLUTIONS</span>
+                        <span
+                            class="hidden sm:block text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent">Laboratory
+                            Furniture &amp; Clean Room Projects</span>
                     </div>
                 </a>
                 <p class="text-slate-400 max-w-sm leading-relaxed mb-6">#218, 2nd Floor, 2nd Cross, Sachidananda Nagara,
@@ -245,7 +263,7 @@
             </div>
             <div>
                 <h4 class="font-bold text-white mb-6 uppercase tracking-wider text-sm">Contact</h4>
-                <p class="text-slate-400 leading-relaxed mb-4">+91 9845755344<br />rrlabsolutions@gmail.com</p>
+                <p class="text-slate-400 leading-relaxed mb-4"><a href="tel:+919845755344" class="hover:text-brand-accent transition-colors hover:underline">+91 9845755344</a><br /><a href="mailto:rrlabsolutions@gmail.com" class="hover:text-brand-accent transition-colors hover:underline">rrlabsolutions@gmail.com</a></p>
                 <a href="contact.html" class="text-brand-accent hover:text-white font-bold transition-colors">Get In
                     Touch &rarr;</a>
             </div>
@@ -357,7 +375,7 @@
                     submitBtn.classList.add('bg-green-600');
                     submitBtn.innerText = 'Sent Successfully!';
                     form.reset();
-                    
+
                     setTimeout(() => {
                         submitBtn.classList.add('bg-brand-navy', 'hover:bg-brand-accent');
                         submitBtn.classList.remove('bg-green-600');
@@ -369,10 +387,10 @@
                 }
             } catch (error) {
                 console.error('Submission error:', error);
-                
+
                 // Fallback to mailto if API fails (e.g., if hosted on static platform like GitHub Pages)
                 const confirmFallback = confirm("Automatic sending failed. Would you like to open your default email app instead?");
-                
+
                 if (confirmFallback) {
                     const subject = encodeURIComponent(`Project Inquiry from ${data.name} at ${data.company}`);
                     const body = encodeURIComponent(
@@ -392,6 +410,25 @@
             }
         });
     </script>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919845755344?text=Ready%20to%20upgrade%20your%20facility%3F%20Connect%20with%20our%20technical%20team." target="_blank" rel="noopener"
+    aria-label="Chat on WhatsApp"
+    style="position:fixed;bottom:28px;right:24px;z-index:9999;display:flex;align-items:center;justify-content:center;width:62px;height:62px;background:#25D366;border-radius:50%;box-shadow:0 4px 20px rgba(37,211,102,0.45);text-decoration:none;transition:transform 0.2s ease,box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.1)';this.style.boxShadow='0 6px 28px rgba(37,211,102,0.6)';"
+    onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 4px 20px rgba(37,211,102,0.45)';">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+      <path d="M16 2C8.268 2 2 8.268 2 16c0 2.478.662 4.802 1.816 6.805L2 30l7.36-1.78A13.94 13.94 0 0 0 16 30c7.732 0 14-6.268 14-14S23.732 2 16 2z" fill="#25D366"/>
+      <path d="M23.01 19.31c-.33-.165-1.95-.962-2.252-1.072-.303-.11-.523-.165-.743.165-.22.33-.852 1.072-1.045 1.292-.192.22-.385.248-.715.083-.33-.165-1.394-.514-2.656-1.638-.981-.874-1.643-1.953-1.836-2.283-.192-.33-.02-.508.145-.672.148-.148.33-.385.495-.578.165-.192.22-.33.33-.55.11-.22.055-.413-.027-.578-.083-.165-.743-1.792-1.018-2.453-.268-.644-.54-.556-.743-.566l-.633-.011c-.22 0-.578.083-.88.413-.303.33-1.155 1.128-1.155 2.75 0 1.622 1.182 3.19 1.347 3.41.165.22 2.325 3.549 5.634 4.977.788.34 1.402.543 1.88.695.79.25 1.508.215 2.077.13.634-.094 1.95-.797 2.225-1.567.275-.77.275-1.43.192-1.567-.082-.137-.302-.22-.632-.385z" fill="#fff"/>
+    </svg>
+    <span style="position:absolute;top:-4px;right:-4px;width:16px;height:16px;background:#FF6600;border-radius:50%;animation:wa-pulse 1.8s ease-in-out infinite;"></span>
+  </a>
+  <style>
+    @keyframes wa-pulse {
+      0%,100%{transform:scale(1);opacity:1;}
+      50%{transform:scale(1.5);opacity:0;}
+    }
+  </style>
 </body>
 
 </html>
